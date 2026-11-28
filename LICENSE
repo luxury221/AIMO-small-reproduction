@@ -1,15 +1,3 @@
-Scope of the project license
-
-The MIT grant below applies only to original project software for which the
-project contributors hold the necessary licensing rights, including such
-original software carried in the nested source archives. It does not relicense
-third-party code, datasets, cached third-party data/labels, model weights,
-the NeurIPS template, or the paper text and figures. See LICENSE-SCOPE.md
-and THIRD_PARTY_NOTICES.md for exclusions and unresolved third-party terms.
-
-The report's publication license is managed separately in OpenReview.
-An original-code license grant does not authorize publishing this entire packet.
-
 MIT License
 
 Copyright (c) 2026 The project contributors
