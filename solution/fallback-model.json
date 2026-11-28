@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "feature_names": [
+    "behavior.agreement"
+  ],
+  "config": {
+    "name": "agreement-logistic-c1",
+    "method": "logistic",
+    "C": 1.0,
+    "historical_weight": 0.0
+  },
+  "mean": [
+    0.6839826839826841
+  ],
+  "scale": [
+    0.34772442645927626
+  ],
+  "bias": 0.022952506452047834,
+  "weights": [
+    -1.0552378483719957
+  ],
+  "training_rows": 31,
+  "feature_precision": "NF4 locally; BF16 online",
+  "behavior_schema": "answer-consistency-v1-512-96",
+  "selection": "One fixed agreement feature, fixed C=1; negative association discovered post-hoc on reused public data."
+}

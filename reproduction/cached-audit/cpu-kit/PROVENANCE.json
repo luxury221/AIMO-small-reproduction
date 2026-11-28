@@ -1,0 +1,28 @@
+{
+  "scope": "Cached-feature numerical fitting only, not original model inference, label production, raw-cache regeneration, full historical environment or scientific performance.",
+  "created_utc": "2026-10-29T17:20:12.768185+00:00",
+  "source_origins_sha256": {
+    "reports/result-driven-goal-20261030/repro-relation/protocol.json": "e375d5d29440db87296e6769b551f93f9a1934bee5561ad6acd1b0ec940b5682",
+    "reports/result-driven-goal-20261030/repro-relation/result.json": "5d0e29170db821696bdc73938009a72c107f7739febbaa6e4c558e70a89c4823",
+    "reports/result-driven-goal-20261030/repro-relation/training-matrix.json": "d5ecf6285e46184f58c997e4e71cb4641040cd9fe0c0e91c9b3addce3b9550c3",
+    "reports/result-driven-goal-20261030/repro-fallback/protocol.json": "7f6a20bfa283560eb966e9a5c7ec4c8e3e2d11b9fdbd9b3f3d65bd62e84d323c",
+    "reports/result-driven-goal-20261030/repro-fallback/result.json": "f88cfb8b1c07572ed41aab04d593bd9367ccc5ec9c1d760c1081c28393f9afa0",
+    "reports/result-driven-goal-20261030/repro-fallback/training-matrix.json": "4b91d79dceb27973b3695c281a4d379b9506820747ad94628b466f0d11c7de25",
+    "reports/result-driven-goal-20261030/repro-combined64/protocol.json": "35b54a4a63a8135d769649405b424a256da75c134b5b98f456a85b68e5bd12cb",
+    "reports/result-driven-goal-20261030/repro-combined64/result.json": "955f6969c074d732d1ca33388cc6d275f0264b350969df2e49876784f6e16b2d",
+    "reports/result-driven-goal-20261030/repro-combined64/training-matrix.json": "5cd51179c9477b33910657025f6566739f72a3904b0397a8c9d50cb9402f457f",
+    "reports/result-driven-goal-20261030/repro-combined64/audited-features43.json": "057b289c8636e44cc7bde57c6a736028089cad99029de768435cdff8b27ac7ed",
+    "scripts/train_numeric_trace_correction.py": "2cde79a8b3e439059ae872a0eed69b1195b00bd164ebd45f1ea745f788dd2cb8",
+    "scripts/train_target_transfer.py": "05def93aaeca4765680eb8c07a8c82d488b11f79da55f1568747ac1294e51dd1",
+    "runs/native-equivalence-confidence-v1/model.json": "6c28826521ee2d65220bedc807316372340557cca180edadde8136710ac69e3b",
+    "runs/behavior-probe-v1/model.json": "19f57026963cc390805d24b1b122baa38754b1ac23905bbbbca53941e9134c89",
+    "runs/small-template-free-transfer-t4-v2/training-v1/readouts/combined30.json": "35f4ebf05121b5b8bed937460cd645757cb6831cc25176577a53dd40e559f08a",
+    "runs/small-template-free-transfer-t4-v2/implementation/source/template_free_readout.py": "87da1c88fc5f38d40dde7b1fbada73497d6260fa166eca2d0d664f03adf2f96b",
+    "runs/small-template-free-transfer-t4-v2/implementation/source/template_free_training.py": "9dd87dd198de26106909c954a960a907f6037ef3d9e3bdb0e89f984849f8f8d5"
+  },
+  "extracted_function_sha256": {
+    "relation_fit.py": "22b428a1eed159d6819ddf2c8fcbf80b713f1cecc1af9c90bd1aa0def95f0bc8",
+    "fallback_fit.py": "2a63ccccfb8f5e96eeb7feeacbfe0be62fe8e609659e2d5b3f8887e7f01149c9"
+  },
+  "publication_status": "LOCAL_ONLY_PENDING_LICENSE_AND_AUTHOR_REVIEW"
+}

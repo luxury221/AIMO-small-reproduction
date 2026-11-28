@@ -1,0 +1,40 @@
+# Local build output and experiment artifacts
+/artifacts/
+/data/
+/models/
+/checkpoints/
+/runs/
+/logs/
+/reports/
+/cache/
+/.cache/
+*.zip
+!reproduction/frozen-inference/Relation-Small.zip
+!reproduction/frozen-inference/Sensitivity-Small.zip
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# Python and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local credentials and editor state
+.env
+.env.*
+!.env.example
+*credentials*
+*cookie*
+*token*.json
+*.pem
+*.key
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

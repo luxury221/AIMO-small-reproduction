@@ -1,0 +1,33 @@
+{
+  "feature_names": [
+    "equivalence.mean_relation_context_grounding",
+    "equivalence.context_change_in_form_disagreement",
+    "equivalence.mean_first_difference_grounding",
+    "equivalence.mean_present_relation_support"
+  ],
+  "mean": [
+    1.5979091673056718,
+    2.1369682519247384,
+    -0.27139136904761907,
+    4.306884461371023
+  ],
+  "scale": [
+    3.1060059550278907,
+    3.8811614069316427,
+    1.561813816688933,
+    3.9305686319613073
+  ],
+  "weights": [
+    -0.6625953212172077,
+    0.08710398238574879,
+    0.9287960353605172,
+    -0.37282349771028594
+  ],
+  "bias": -0.05184622514867344,
+  "training_rows": 32,
+  "config": {
+    "method": "logistic",
+    "C": 1.0,
+    "name": "native-equivalence-confidence-v1"
+  }
+}

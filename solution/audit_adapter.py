@@ -1,0 +1,1 @@
+from relation_equivalence_solution.audit_adapter import inspect_record

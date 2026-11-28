@@ -1,0 +1,58 @@
+{
+  "schema": "fixed-fallback-grouped-cv-before-execution-v1",
+  "registered_before_this_diagnostic": true,
+  "purpose": "FCt5 item 2: grouped diagnostics on the original public fallback fitting records.",
+  "data_sha256": "4b91d79dceb27973b3695c281a4d379b9506820747ad94628b466f0d11c7de25",
+  "fitting_source_sha256": "8698cae35e8df7e5e50b4ff488dd1cb5ba11ee959548a0fbde103e3d2b35945d",
+  "rows": 31,
+  "groups": 18,
+  "split": "Leave one original statement-group ID out; remove all its models from training.",
+  "held_out_groups_in_order": [
+    "0e9ce20f209349c8f69cc68fbd16d8feff7df4f7f20120e4716075f6f8f65144",
+    "152c5d288318e4f9b7de184cc5198472487b7a9316fa701ab69ea83d3a98771a",
+    "19d2dd90a444047e31d21d8503b01ce0af44d9f06e0f3073208a8df0e8b4ea3a",
+    "301406188c8b2770a2dffc0e801cc3a5541c4899730b33c6e7990c070e8eaea0",
+    "4355a127c6e59fd7f323f98b2deb350ae6b69bdd1ee56f60d7dca2d815f04188",
+    "6b9919b5a97b3accc99334acf46717559598a52ef234e72a7ffefc0b251b32e8",
+    "76e5abc36e86d7e71d25f747e24db26ee903228fcc31874bea536faca90dfa3f",
+    "781def60decdbcce2c24664804f2e6013cc815eefa662464a88dec0410da19fb",
+    "92b4b04844ab0aa6e8677bb7f6d44dafb1d54372c4eb2834dc8b4a9aa0dd35a8",
+    "a65e07f3fc86289c7aa1755153d31bec203dd2b4a78599be09539435dd9f86cc",
+    "b8339b716dcfe52c3a33814f3e029ee6bff13bbde5926a3fba359b012e3911ae",
+    "bd2b92d8a3f335a248bf45b4163a253afff57ba094ed6b7affc73f84b7581aa0",
+    "c2417e6acfbb6e0ddf935cb807a7435d2737bbfe9ce17f69a9457b0429127a6e",
+    "d9afc05a8cd074f1ed55bf167702288bde0c4871660e59ec5ccf3a6a70c978c2",
+    "ddf476306fd4b90d958a5baea1bccecdff207357ce1ff0b7b91d434ed84da618",
+    "e21789ecce8216f7973a5c5794c4fc5211f102f9b292207283694af4f88c986b",
+    "ee0d3bcb2afc9c3293054e343a0ef088a2c7158deac929035b34ed6f6346f735",
+    "fb007fb19911426baa23d9a0145320ab777a948f3306676e3c805e12c8d097f2"
+  ],
+  "historical_group_definitions": "Reuse the original frozen group IDs; do not recluster after seeing outcomes.",
+  "fit": {
+    "method": "logistic",
+    "C": 1.0,
+    "historical_weight": 0.0,
+    "scaling": "Train-only inverse-group-frequency and class-mass weights.",
+    "max_iter": 3000,
+    "random_state": 42
+  },
+  "primary_decision": "robust iff the refitted scalar logit is strictly negative, preserving the deployed outer negation.",
+  "comparators": [
+    "Always Robust",
+    "The same refitted scalar probe before outer negation"
+  ],
+  "metrics": [
+    "Pooled row accuracy",
+    "Pooled balanced accuracy",
+    "Group-weighted pooled balanced accuracy",
+    "Confusion counts",
+    "Per-fold predictions and train/test group separation"
+  ],
+  "invalid_fold_policy": "Record and fail the complete-cohort estimate if any training fold lacks either label.",
+  "full_fitting_reconstruction": "One fit must reproduce the frozen fallback coefficients before cross-validation.",
+  "model_selection": false,
+  "threshold_tuning": false,
+  "new_language_model_calls": 0,
+  "generation_precision": "Historical NF4 caches; online fallback uses BF16.",
+  "scope_limit": "All records and the outer sign choice were development-exposed; group exclusion does not make this a prospective independent test."
+}

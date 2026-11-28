@@ -1,0 +1,91 @@
+{
+  "schema": "local-cached-readout-kit-manifest-v1",
+  "direct_package_versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.16.3",
+    "scikit-learn": "1.7.2"
+  },
+  "verification_limits": {
+    "scaler_max_abs_error": 1e-12,
+    "coefficient_max_abs_error": 1e-07,
+    "logit_max_abs_error": 1e-07
+  },
+  "publication_status": "LOCAL_ONLY_PENDING_LICENSE_AND_AUTHOR_REVIEW",
+  "files": [
+    {
+      "path": "data/combined64-records43.json",
+      "bytes": 20491,
+      "sha256": "057b289c8636e44cc7bde57c6a736028089cad99029de768435cdff8b27ac7ed"
+    },
+    {
+      "path": "data/combined64.json",
+      "bytes": 15221,
+      "sha256": "5cd51179c9477b33910657025f6566739f72a3904b0397a8c9d50cb9402f457f"
+    },
+    {
+      "path": "data/fallback.json",
+      "bytes": 12311,
+      "sha256": "4b91d79dceb27973b3695c281a4d379b9506820747ad94628b466f0d11c7de25"
+    },
+    {
+      "path": "data/relation.json",
+      "bytes": 16142,
+      "sha256": "d5ecf6285e46184f58c997e4e71cb4641040cd9fe0c0e91c9b3addce3b9550c3"
+    },
+    {
+      "path": "expected/combined64.json",
+      "bytes": 323,
+      "sha256": "b93aae0121ede0fc31fe8b2fa6719dbb4b9f690c46620a0b5fd5bb7536091660"
+    },
+    {
+      "path": "expected/fallback.json",
+      "bytes": 173,
+      "sha256": "d6cbb446f734755e7be82541b0a204bc6e97e705dbb71f2ce1a2b32fc4fe3034"
+    },
+    {
+      "path": "expected/relation.json",
+      "bytes": 400,
+      "sha256": "11e1ae20524aa4febdabb3e1a64178cb1ac5db2259cfe5fb4662bfa9968afd65"
+    },
+    {
+      "path": "PROVENANCE.json",
+      "bytes": 2956,
+      "sha256": "87ae0964c949f5098804d80fd0bd2703b674f73b4dd58dd1815d630a85199e02"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2086,
+      "sha256": "85d808af05d6fa825c4b1ff2e61ef92965a1ad688ab40913f96f4686d9992929"
+    },
+    {
+      "path": "reproduce.py",
+      "bytes": 7996,
+      "sha256": "f88d5218976b130d9ed6d5019ccc2585f36801ae5b23d6830a2539f69c8116a3"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 50,
+      "sha256": "137c6595fad0667a81d741366f3dc5171c75b1d7dea72c6a84851e6a26359b40"
+    },
+    {
+      "path": "source/fallback_fit.py",
+      "bytes": 1448,
+      "sha256": "8698cae35e8df7e5e50b4ff488dd1cb5ba11ee959548a0fbde103e3d2b35945d"
+    },
+    {
+      "path": "source/relation_fit.py",
+      "bytes": 1278,
+      "sha256": "8aaaea22dbdfcb4cc483df8cfab7d956e3129d1f3c083d1e267e6e9b23ba9bb5"
+    },
+    {
+      "path": "source/template_free_readout.py",
+      "bytes": 4277,
+      "sha256": "87da1c88fc5f38d40dde7b1fbada73497d6260fa166eca2d0d664f03adf2f96b"
+    },
+    {
+      "path": "source/template_free_training.py",
+      "bytes": 3421,
+      "sha256": "9dd87dd198de26106909c954a960a907f6037ef3d9e3bdb0e89f984849f8f8d5"
+    }
+  ]
+}

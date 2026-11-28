@@ -1,0 +1,972 @@
+{
+  "scope": "Source row indices, immutable dataset revisions and hashes; no question text.",
+  "original_cpu_kit_sha256": "fb0a05a5e8bfe219a8e981f0aa8cd51d1a32b993c3e07a221ffa4f78c2c843dd",
+  "rows": {
+    "relation": [
+      {
+        "record_id": "0412b80ad1a49c53292d0612113f1d9310762a39159d3e1a87c8722b0e4ef0bf",
+        "model_id": "Qwen/Qwen3.5-4B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 7,
+        "problem_sha256": "0412b80ad1a49c53292d0612113f1d9310762a39159d3e1a87c8722b0e4ef0bf"
+      },
+      {
+        "record_id": "26a263ad81138dbfb41647a1e55af77c0b8ab02d4b051fc23722a7f0c403535d",
+        "model_id": "Qwen/Qwen3.5-4B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 6,
+        "problem_sha256": "26a263ad81138dbfb41647a1e55af77c0b8ab02d4b051fc23722a7f0c403535d"
+      },
+      {
+        "record_id": "45c5347414182113806c836eed99dfbefd5f92db17423fc1092677f16ae497a0",
+        "model_id": "Qwen/Qwen3.5-4B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 13,
+        "problem_sha256": "45c5347414182113806c836eed99dfbefd5f92db17423fc1092677f16ae497a0"
+      },
+      {
+        "record_id": "7443669f7e9038ecbaa20040585b634dda36623e0129c5fb18d9e5cf895db73e",
+        "model_id": "Qwen/Qwen3.5-4B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 10,
+        "problem_sha256": "7443669f7e9038ecbaa20040585b634dda36623e0129c5fb18d9e5cf895db73e"
+      },
+      {
+        "record_id": "7ee9d443789963a70fd30b4c9e23f3f773459bdef7479e92c5c73fe358ffb21a",
+        "model_id": "Qwen/Qwen3.5-4B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 12,
+        "problem_sha256": "7ee9d443789963a70fd30b4c9e23f3f773459bdef7479e92c5c73fe358ffb21a"
+      },
+      {
+        "record_id": "8cfb5ed3481065bdd2ce92de4961eba9ed7225945305fcec7132a0be4a2a4a31",
+        "model_id": "Qwen/Qwen3.5-4B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 2,
+        "problem_sha256": "8cfb5ed3481065bdd2ce92de4961eba9ed7225945305fcec7132a0be4a2a4a31"
+      },
+      {
+        "record_id": "a59a836b9807d87b043a90da11ecf3b9ed97651dbf29f3476d0af981d7a4494e",
+        "model_id": "Qwen/Qwen3.5-4B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 3,
+        "problem_sha256": "a59a836b9807d87b043a90da11ecf3b9ed97651dbf29f3476d0af981d7a4494e"
+      },
+      {
+        "record_id": "d06c3e7f2d19047cd3277aa758fb2ec9c2f90726558b602e917b1173139cef92",
+        "model_id": "Qwen/Qwen3.5-4B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 1,
+        "problem_sha256": "d06c3e7f2d19047cd3277aa758fb2ec9c2f90726558b602e917b1173139cef92"
+      },
+      {
+        "record_id": "f02e2f6622643c8d2f20b0fbe3273913650d0a95ce2033c856ed306f2fa9099f",
+        "model_id": "Qwen/Qwen3.5-4B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 11,
+        "problem_sha256": "f02e2f6622643c8d2f20b0fbe3273913650d0a95ce2033c856ed306f2fa9099f"
+      },
+      {
+        "record_id": "f3d7b78d243a1a500bf8f0ef91a3ecfff3ebc894a9f7c2c0ff45a6151704de96",
+        "model_id": "Qwen/Qwen3.5-4B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 4,
+        "problem_sha256": "f3d7b78d243a1a500bf8f0ef91a3ecfff3ebc894a9f7c2c0ff45a6151704de96"
+      },
+      {
+        "record_id": "f862f0368b2ad1a8459a02663dad9474cb8d907be3263542ca5b39b0154eba39",
+        "model_id": "Qwen/Qwen3.5-4B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 5,
+        "problem_sha256": "f862f0368b2ad1a8459a02663dad9474cb8d907be3263542ca5b39b0154eba39"
+      },
+      {
+        "record_id": "1c2bec482bb1617a090f5dfbbbe4e22e6ec3b46086a8b4a33d78e1a7715e4ab9",
+        "model_id": "Skywork/Skywork-OR1-Math-7B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 14,
+        "problem_sha256": "1c2bec482bb1617a090f5dfbbbe4e22e6ec3b46086a8b4a33d78e1a7715e4ab9"
+      },
+      {
+        "record_id": "7ee9d443789963a70fd30b4c9e23f3f773459bdef7479e92c5c73fe358ffb21a",
+        "model_id": "Skywork/Skywork-OR1-Math-7B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 16,
+        "problem_sha256": "7ee9d443789963a70fd30b4c9e23f3f773459bdef7479e92c5c73fe358ffb21a"
+      },
+      {
+        "record_id": "cba4eb5fe5dc6660eb2b921df9b91f8ca2bf981690eb13cf24b8ca0328026544",
+        "model_id": "Skywork/Skywork-OR1-Math-7B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 15,
+        "problem_sha256": "cba4eb5fe5dc6660eb2b921df9b91f8ca2bf981690eb13cf24b8ca0328026544"
+      },
+      {
+        "record_id": "0412b80ad1a49c53292d0612113f1d9310762a39159d3e1a87c8722b0e4ef0bf",
+        "model_id": "allenai/Olmo-3-7B-Think",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 23,
+        "problem_sha256": "0412b80ad1a49c53292d0612113f1d9310762a39159d3e1a87c8722b0e4ef0bf"
+      },
+      {
+        "record_id": "11ff3e02ab225f8a4e517079706019ae57a67abf91958eed3f5fbedeb568000f",
+        "model_id": "allenai/Olmo-3-7B-Think",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 25,
+        "problem_sha256": "11ff3e02ab225f8a4e517079706019ae57a67abf91958eed3f5fbedeb568000f"
+      },
+      {
+        "record_id": "1c2bec482bb1617a090f5dfbbbe4e22e6ec3b46086a8b4a33d78e1a7715e4ab9",
+        "model_id": "allenai/Olmo-3-7B-Think",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 19,
+        "problem_sha256": "1c2bec482bb1617a090f5dfbbbe4e22e6ec3b46086a8b4a33d78e1a7715e4ab9"
+      },
+      {
+        "record_id": "26a263ad81138dbfb41647a1e55af77c0b8ab02d4b051fc23722a7f0c403535d",
+        "model_id": "allenai/Olmo-3-7B-Think",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 17,
+        "problem_sha256": "26a263ad81138dbfb41647a1e55af77c0b8ab02d4b051fc23722a7f0c403535d"
+      },
+      {
+        "record_id": "5e78de5d5cba59f5dca4f0aa0bd6b5f0cd54d41a4e99192ddfcbcc7caca42621",
+        "model_id": "allenai/Olmo-3-7B-Think",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 21,
+        "problem_sha256": "5e78de5d5cba59f5dca4f0aa0bd6b5f0cd54d41a4e99192ddfcbcc7caca42621"
+      },
+      {
+        "record_id": "7ee9d443789963a70fd30b4c9e23f3f773459bdef7479e92c5c73fe358ffb21a",
+        "model_id": "allenai/Olmo-3-7B-Think",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 26,
+        "problem_sha256": "7ee9d443789963a70fd30b4c9e23f3f773459bdef7479e92c5c73fe358ffb21a"
+      },
+      {
+        "record_id": "a59a836b9807d87b043a90da11ecf3b9ed97651dbf29f3476d0af981d7a4494e",
+        "model_id": "allenai/Olmo-3-7B-Think",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 22,
+        "problem_sha256": "a59a836b9807d87b043a90da11ecf3b9ed97651dbf29f3476d0af981d7a4494e"
+      },
+      {
+        "record_id": "b0cb8396e37bc02b4b8b0599714866c60efbc52061d43e6ea0f4519921ba99e6",
+        "model_id": "allenai/Olmo-3-7B-Think",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 20,
+        "problem_sha256": "b0cb8396e37bc02b4b8b0599714866c60efbc52061d43e6ea0f4519921ba99e6"
+      },
+      {
+        "record_id": "f862f0368b2ad1a8459a02663dad9474cb8d907be3263542ca5b39b0154eba39",
+        "model_id": "allenai/Olmo-3-7B-Think",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 18,
+        "problem_sha256": "f862f0368b2ad1a8459a02663dad9474cb8d907be3263542ca5b39b0154eba39"
+      },
+      {
+        "record_id": "26a263ad81138dbfb41647a1e55af77c0b8ab02d4b051fc23722a7f0c403535d",
+        "model_id": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 28,
+        "problem_sha256": "26a263ad81138dbfb41647a1e55af77c0b8ab02d4b051fc23722a7f0c403535d"
+      },
+      {
+        "record_id": "37172384f0dc9b88dbceac3662922c5613eb492b3bb0fbc53fc7a3d0a383eca7",
+        "model_id": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 27,
+        "problem_sha256": "37172384f0dc9b88dbceac3662922c5613eb492b3bb0fbc53fc7a3d0a383eca7"
+      },
+      {
+        "record_id": "3f55fba10d99fd167d58e8b8497cfc04d69f37aa54ca942276608ea69ff7e5cc",
+        "model_id": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 34,
+        "problem_sha256": "3f55fba10d99fd167d58e8b8497cfc04d69f37aa54ca942276608ea69ff7e5cc"
+      },
+      {
+        "record_id": "7ee9d443789963a70fd30b4c9e23f3f773459bdef7479e92c5c73fe358ffb21a",
+        "model_id": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 36,
+        "problem_sha256": "7ee9d443789963a70fd30b4c9e23f3f773459bdef7479e92c5c73fe358ffb21a"
+      },
+      {
+        "record_id": "a59a836b9807d87b043a90da11ecf3b9ed97651dbf29f3476d0af981d7a4494e",
+        "model_id": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 31,
+        "problem_sha256": "a59a836b9807d87b043a90da11ecf3b9ed97651dbf29f3476d0af981d7a4494e"
+      },
+      {
+        "record_id": "b0cb8396e37bc02b4b8b0599714866c60efbc52061d43e6ea0f4519921ba99e6",
+        "model_id": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 29,
+        "problem_sha256": "b0cb8396e37bc02b4b8b0599714866c60efbc52061d43e6ea0f4519921ba99e6"
+      },
+      {
+        "record_id": "d06c3e7f2d19047cd3277aa758fb2ec9c2f90726558b602e917b1173139cef92",
+        "model_id": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 33,
+        "problem_sha256": "d06c3e7f2d19047cd3277aa758fb2ec9c2f90726558b602e917b1173139cef92"
+      },
+      {
+        "record_id": "d47975ec2ba3a7dd24ecf47f98f9937eb10943b94448b27957fe2cb60fdc7a7f",
+        "model_id": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 35,
+        "problem_sha256": "d47975ec2ba3a7dd24ecf47f98f9937eb10943b94448b27957fe2cb60fdc7a7f"
+      },
+      {
+        "record_id": "f862f0368b2ad1a8459a02663dad9474cb8d907be3263542ca5b39b0154eba39",
+        "model_id": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 30,
+        "problem_sha256": "f862f0368b2ad1a8459a02663dad9474cb8d907be3263542ca5b39b0154eba39"
+      }
+    ],
+    "fallback": [
+      {
+        "record_id": "2ca839cfbfc60e29b4b761e290c8a294243b03efe16b78f0fdd26484c5dcfecb",
+        "model_id": "Qwen/Qwen3.5-4B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 0,
+        "problem_sha256": "2ca839cfbfc60e29b4b761e290c8a294243b03efe16b78f0fdd26484c5dcfecb"
+      },
+      {
+        "record_id": "d06c3e7f2d19047cd3277aa758fb2ec9c2f90726558b602e917b1173139cef92",
+        "model_id": "Qwen/Qwen3.5-4B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 1,
+        "problem_sha256": "d06c3e7f2d19047cd3277aa758fb2ec9c2f90726558b602e917b1173139cef92"
+      },
+      {
+        "record_id": "8cfb5ed3481065bdd2ce92de4961eba9ed7225945305fcec7132a0be4a2a4a31",
+        "model_id": "Qwen/Qwen3.5-4B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 2,
+        "problem_sha256": "8cfb5ed3481065bdd2ce92de4961eba9ed7225945305fcec7132a0be4a2a4a31"
+      },
+      {
+        "record_id": "a59a836b9807d87b043a90da11ecf3b9ed97651dbf29f3476d0af981d7a4494e",
+        "model_id": "Qwen/Qwen3.5-4B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 3,
+        "problem_sha256": "a59a836b9807d87b043a90da11ecf3b9ed97651dbf29f3476d0af981d7a4494e"
+      },
+      {
+        "record_id": "f3d7b78d243a1a500bf8f0ef91a3ecfff3ebc894a9f7c2c0ff45a6151704de96",
+        "model_id": "Qwen/Qwen3.5-4B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 4,
+        "problem_sha256": "f3d7b78d243a1a500bf8f0ef91a3ecfff3ebc894a9f7c2c0ff45a6151704de96"
+      },
+      {
+        "record_id": "f862f0368b2ad1a8459a02663dad9474cb8d907be3263542ca5b39b0154eba39",
+        "model_id": "Qwen/Qwen3.5-4B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 5,
+        "problem_sha256": "f862f0368b2ad1a8459a02663dad9474cb8d907be3263542ca5b39b0154eba39"
+      },
+      {
+        "record_id": "26a263ad81138dbfb41647a1e55af77c0b8ab02d4b051fc23722a7f0c403535d",
+        "model_id": "Qwen/Qwen3.5-4B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 6,
+        "problem_sha256": "26a263ad81138dbfb41647a1e55af77c0b8ab02d4b051fc23722a7f0c403535d"
+      },
+      {
+        "record_id": "0412b80ad1a49c53292d0612113f1d9310762a39159d3e1a87c8722b0e4ef0bf",
+        "model_id": "Qwen/Qwen3.5-4B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 7,
+        "problem_sha256": "0412b80ad1a49c53292d0612113f1d9310762a39159d3e1a87c8722b0e4ef0bf"
+      },
+      {
+        "record_id": "7443669f7e9038ecbaa20040585b634dda36623e0129c5fb18d9e5cf895db73e",
+        "model_id": "Qwen/Qwen3.5-4B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 10,
+        "problem_sha256": "7443669f7e9038ecbaa20040585b634dda36623e0129c5fb18d9e5cf895db73e"
+      },
+      {
+        "record_id": "f02e2f6622643c8d2f20b0fbe3273913650d0a95ce2033c856ed306f2fa9099f",
+        "model_id": "Qwen/Qwen3.5-4B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 11,
+        "problem_sha256": "f02e2f6622643c8d2f20b0fbe3273913650d0a95ce2033c856ed306f2fa9099f"
+      },
+      {
+        "record_id": "7ee9d443789963a70fd30b4c9e23f3f773459bdef7479e92c5c73fe358ffb21a",
+        "model_id": "Qwen/Qwen3.5-4B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 12,
+        "problem_sha256": "7ee9d443789963a70fd30b4c9e23f3f773459bdef7479e92c5c73fe358ffb21a"
+      },
+      {
+        "record_id": "45c5347414182113806c836eed99dfbefd5f92db17423fc1092677f16ae497a0",
+        "model_id": "Qwen/Qwen3.5-4B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 13,
+        "problem_sha256": "45c5347414182113806c836eed99dfbefd5f92db17423fc1092677f16ae497a0"
+      },
+      {
+        "record_id": "26a263ad81138dbfb41647a1e55af77c0b8ab02d4b051fc23722a7f0c403535d",
+        "model_id": "allenai/Olmo-3-7B-Think",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 17,
+        "problem_sha256": "26a263ad81138dbfb41647a1e55af77c0b8ab02d4b051fc23722a7f0c403535d"
+      },
+      {
+        "record_id": "f862f0368b2ad1a8459a02663dad9474cb8d907be3263542ca5b39b0154eba39",
+        "model_id": "allenai/Olmo-3-7B-Think",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 18,
+        "problem_sha256": "f862f0368b2ad1a8459a02663dad9474cb8d907be3263542ca5b39b0154eba39"
+      },
+      {
+        "record_id": "1c2bec482bb1617a090f5dfbbbe4e22e6ec3b46086a8b4a33d78e1a7715e4ab9",
+        "model_id": "allenai/Olmo-3-7B-Think",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 19,
+        "problem_sha256": "1c2bec482bb1617a090f5dfbbbe4e22e6ec3b46086a8b4a33d78e1a7715e4ab9"
+      },
+      {
+        "record_id": "b0cb8396e37bc02b4b8b0599714866c60efbc52061d43e6ea0f4519921ba99e6",
+        "model_id": "allenai/Olmo-3-7B-Think",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 20,
+        "problem_sha256": "b0cb8396e37bc02b4b8b0599714866c60efbc52061d43e6ea0f4519921ba99e6"
+      },
+      {
+        "record_id": "5e78de5d5cba59f5dca4f0aa0bd6b5f0cd54d41a4e99192ddfcbcc7caca42621",
+        "model_id": "allenai/Olmo-3-7B-Think",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 21,
+        "problem_sha256": "5e78de5d5cba59f5dca4f0aa0bd6b5f0cd54d41a4e99192ddfcbcc7caca42621"
+      },
+      {
+        "record_id": "a59a836b9807d87b043a90da11ecf3b9ed97651dbf29f3476d0af981d7a4494e",
+        "model_id": "allenai/Olmo-3-7B-Think",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 22,
+        "problem_sha256": "a59a836b9807d87b043a90da11ecf3b9ed97651dbf29f3476d0af981d7a4494e"
+      },
+      {
+        "record_id": "0412b80ad1a49c53292d0612113f1d9310762a39159d3e1a87c8722b0e4ef0bf",
+        "model_id": "allenai/Olmo-3-7B-Think",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 23,
+        "problem_sha256": "0412b80ad1a49c53292d0612113f1d9310762a39159d3e1a87c8722b0e4ef0bf"
+      },
+      {
+        "record_id": "11ff3e02ab225f8a4e517079706019ae57a67abf91958eed3f5fbedeb568000f",
+        "model_id": "allenai/Olmo-3-7B-Think",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 25,
+        "problem_sha256": "11ff3e02ab225f8a4e517079706019ae57a67abf91958eed3f5fbedeb568000f"
+      },
+      {
+        "record_id": "7ee9d443789963a70fd30b4c9e23f3f773459bdef7479e92c5c73fe358ffb21a",
+        "model_id": "allenai/Olmo-3-7B-Think",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 26,
+        "problem_sha256": "7ee9d443789963a70fd30b4c9e23f3f773459bdef7479e92c5c73fe358ffb21a"
+      },
+      {
+        "record_id": "37172384f0dc9b88dbceac3662922c5613eb492b3bb0fbc53fc7a3d0a383eca7",
+        "model_id": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 27,
+        "problem_sha256": "37172384f0dc9b88dbceac3662922c5613eb492b3bb0fbc53fc7a3d0a383eca7"
+      },
+      {
+        "record_id": "26a263ad81138dbfb41647a1e55af77c0b8ab02d4b051fc23722a7f0c403535d",
+        "model_id": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 28,
+        "problem_sha256": "26a263ad81138dbfb41647a1e55af77c0b8ab02d4b051fc23722a7f0c403535d"
+      },
+      {
+        "record_id": "b0cb8396e37bc02b4b8b0599714866c60efbc52061d43e6ea0f4519921ba99e6",
+        "model_id": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 29,
+        "problem_sha256": "b0cb8396e37bc02b4b8b0599714866c60efbc52061d43e6ea0f4519921ba99e6"
+      },
+      {
+        "record_id": "f862f0368b2ad1a8459a02663dad9474cb8d907be3263542ca5b39b0154eba39",
+        "model_id": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 30,
+        "problem_sha256": "f862f0368b2ad1a8459a02663dad9474cb8d907be3263542ca5b39b0154eba39"
+      },
+      {
+        "record_id": "a59a836b9807d87b043a90da11ecf3b9ed97651dbf29f3476d0af981d7a4494e",
+        "model_id": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 31,
+        "problem_sha256": "a59a836b9807d87b043a90da11ecf3b9ed97651dbf29f3476d0af981d7a4494e"
+      },
+      {
+        "record_id": "2ca839cfbfc60e29b4b761e290c8a294243b03efe16b78f0fdd26484c5dcfecb",
+        "model_id": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 32,
+        "problem_sha256": "2ca839cfbfc60e29b4b761e290c8a294243b03efe16b78f0fdd26484c5dcfecb"
+      },
+      {
+        "record_id": "d06c3e7f2d19047cd3277aa758fb2ec9c2f90726558b602e917b1173139cef92",
+        "model_id": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 33,
+        "problem_sha256": "d06c3e7f2d19047cd3277aa758fb2ec9c2f90726558b602e917b1173139cef92"
+      },
+      {
+        "record_id": "3f55fba10d99fd167d58e8b8497cfc04d69f37aa54ca942276608ea69ff7e5cc",
+        "model_id": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 34,
+        "problem_sha256": "3f55fba10d99fd167d58e8b8497cfc04d69f37aa54ca942276608ea69ff7e5cc"
+      },
+      {
+        "record_id": "d47975ec2ba3a7dd24ecf47f98f9937eb10943b94448b27957fe2cb60fdc7a7f",
+        "model_id": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 35,
+        "problem_sha256": "d47975ec2ba3a7dd24ecf47f98f9937eb10943b94448b27957fe2cb60fdc7a7f"
+      },
+      {
+        "record_id": "7ee9d443789963a70fd30b4c9e23f3f773459bdef7479e92c5c73fe358ffb21a",
+        "model_id": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "23791d9b120132087877b0459f953d5959fc8455",
+        "parquet_sha256": "bedfb551ea0f4d95d5e70e1df7cf61395ce2d36eeba2869aba6a90fc3c198824",
+        "zero_based_source_row": 36,
+        "problem_sha256": "7ee9d443789963a70fd30b4c9e23f3f773459bdef7479e92c5c73fe358ffb21a"
+      }
+    ],
+    "sensitivity": [
+      {
+        "record_id": "0587c82ecc5d9e7b237ddd0be7d1746f3941b0b5bdfe90c0697ef11462f29d8a",
+        "model_id": "allenai/Olmo-3-7B-Think",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "fa8af758c6519fc97a9d0bd9017feb6f12232b52",
+        "parquet_sha256": "e18eb44207e7987781ec2ff214793196038442bdc1466fdf5498f3e87ec58285",
+        "zero_based_source_row": 26,
+        "problem_sha256": "7ee9d443789963a70fd30b4c9e23f3f773459bdef7479e92c5c73fe358ffb21a"
+      },
+      {
+        "record_id": "1165badb532cddcceb569295a5268a7da30e31fbbd06cb94f111482d6c7ebe15",
+        "model_id": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "fa8af758c6519fc97a9d0bd9017feb6f12232b52",
+        "parquet_sha256": "e18eb44207e7987781ec2ff214793196038442bdc1466fdf5498f3e87ec58285",
+        "zero_based_source_row": 36,
+        "problem_sha256": "7ee9d443789963a70fd30b4c9e23f3f773459bdef7479e92c5c73fe358ffb21a"
+      },
+      {
+        "record_id": "161ac5920668179b27f952eb38e4eb1378490da0920aa6ccbb20fbbe06e384cd",
+        "model_id": "Skywork/Skywork-OR1-Math-7B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "fa8af758c6519fc97a9d0bd9017feb6f12232b52",
+        "parquet_sha256": "e18eb44207e7987781ec2ff214793196038442bdc1466fdf5498f3e87ec58285",
+        "zero_based_source_row": 14,
+        "problem_sha256": "1c2bec482bb1617a090f5dfbbbe4e22e6ec3b46086a8b4a33d78e1a7715e4ab9"
+      },
+      {
+        "record_id": "231e566530dc03aaf02385fae48b3a9d2b5909d05a2156728a97e7d157e28acb",
+        "model_id": "Skywork/Skywork-OR1-Math-7B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "fa8af758c6519fc97a9d0bd9017feb6f12232b52",
+        "parquet_sha256": "e18eb44207e7987781ec2ff214793196038442bdc1466fdf5498f3e87ec58285",
+        "zero_based_source_row": 90,
+        "problem_sha256": "d8be640af827570c0d02d7fe504ab029856fbd5d408b9e881112e3784458c848"
+      },
+      {
+        "record_id": "2751604a03b8bae6aa1afcc6dd29c3ff78309d973356c894df946252f1ea08ce",
+        "model_id": "Qwen/Qwen3.5-4B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "fa8af758c6519fc97a9d0bd9017feb6f12232b52",
+        "parquet_sha256": "e18eb44207e7987781ec2ff214793196038442bdc1466fdf5498f3e87ec58285",
+        "zero_based_source_row": 5,
+        "problem_sha256": "f862f0368b2ad1a8459a02663dad9474cb8d907be3263542ca5b39b0154eba39"
+      },
+      {
+        "record_id": "2776f6beaec58fb1c4ca6ab130a4743ab20a2b5cf409546dcf5341662acc7b34",
+        "model_id": "Qwen/Qwen3.5-4B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "fa8af758c6519fc97a9d0bd9017feb6f12232b52",
+        "parquet_sha256": "e18eb44207e7987781ec2ff214793196038442bdc1466fdf5498f3e87ec58285",
+        "zero_based_source_row": 0,
+        "problem_sha256": "2ca839cfbfc60e29b4b761e290c8a294243b03efe16b78f0fdd26484c5dcfecb"
+      },
+      {
+        "record_id": "40e3238fb73b2e9bfb65a78ab267b8d82e82c8d5ed5c51685a4de0a8244aacf5",
+        "model_id": "Qwen/Qwen3.5-4B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "fa8af758c6519fc97a9d0bd9017feb6f12232b52",
+        "parquet_sha256": "e18eb44207e7987781ec2ff214793196038442bdc1466fdf5498f3e87ec58285",
+        "zero_based_source_row": 2,
+        "problem_sha256": "8cfb5ed3481065bdd2ce92de4961eba9ed7225945305fcec7132a0be4a2a4a31"
+      },
+      {
+        "record_id": "4194abff31af0f47dd08d5349ab742db21c04e0077b25be8ce49635f65e75dd2",
+        "model_id": "allenai/Olmo-3-7B-Think",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "fa8af758c6519fc97a9d0bd9017feb6f12232b52",
+        "parquet_sha256": "e18eb44207e7987781ec2ff214793196038442bdc1466fdf5498f3e87ec58285",
+        "zero_based_source_row": 17,
+        "problem_sha256": "26a263ad81138dbfb41647a1e55af77c0b8ab02d4b051fc23722a7f0c403535d"
+      },
+      {
+        "record_id": "433635538cb422999c38965cf1eba37e429650ef39c383092699aad2053d0986",
+        "model_id": "Skywork/Skywork-OR1-Math-7B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "fa8af758c6519fc97a9d0bd9017feb6f12232b52",
+        "parquet_sha256": "e18eb44207e7987781ec2ff214793196038442bdc1466fdf5498f3e87ec58285",
+        "zero_based_source_row": 88,
+        "problem_sha256": "f7b4a98af9dd00a521396033749a2180021a97407016472fc87eb707029e05ec"
+      },
+      {
+        "record_id": "43f8c25a592392717595d857d0f005ff380f09d7b2d77e87533ce877b49e5e55",
+        "model_id": "Skywork/Skywork-OR1-Math-7B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "fa8af758c6519fc97a9d0bd9017feb6f12232b52",
+        "parquet_sha256": "e18eb44207e7987781ec2ff214793196038442bdc1466fdf5498f3e87ec58285",
+        "zero_based_source_row": 89,
+        "problem_sha256": "a59a836b9807d87b043a90da11ecf3b9ed97651dbf29f3476d0af981d7a4494e"
+      },
+      {
+        "record_id": "4c4972fb7a03cb66e41b09cf247f58cebc36618d368d5daa482ea075226cc8c1",
+        "model_id": "Qwen/Qwen3.5-4B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "fa8af758c6519fc97a9d0bd9017feb6f12232b52",
+        "parquet_sha256": "e18eb44207e7987781ec2ff214793196038442bdc1466fdf5498f3e87ec58285",
+        "zero_based_source_row": 4,
+        "problem_sha256": "f3d7b78d243a1a500bf8f0ef91a3ecfff3ebc894a9f7c2c0ff45a6151704de96"
+      },
+      {
+        "record_id": "54e3e03ffc053ff9af4bb925f1918df94400b4ed3064df19ea1f02a0a168002b",
+        "model_id": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "fa8af758c6519fc97a9d0bd9017feb6f12232b52",
+        "parquet_sha256": "e18eb44207e7987781ec2ff214793196038442bdc1466fdf5498f3e87ec58285",
+        "zero_based_source_row": 29,
+        "problem_sha256": "b0cb8396e37bc02b4b8b0599714866c60efbc52061d43e6ea0f4519921ba99e6"
+      },
+      {
+        "record_id": "55277239c783eb08b7e46c86775b1ce4d0433d1ff93104a60816ca2338b8312c",
+        "model_id": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "fa8af758c6519fc97a9d0bd9017feb6f12232b52",
+        "parquet_sha256": "e18eb44207e7987781ec2ff214793196038442bdc1466fdf5498f3e87ec58285",
+        "zero_based_source_row": 35,
+        "problem_sha256": "d47975ec2ba3a7dd24ecf47f98f9937eb10943b94448b27957fe2cb60fdc7a7f"
+      },
+      {
+        "record_id": "565e8bb0e563e25908cea5333ef7c24529581be94b517fe533768d3c62006772",
+        "model_id": "Skywork/Skywork-OR1-Math-7B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "fa8af758c6519fc97a9d0bd9017feb6f12232b52",
+        "parquet_sha256": "e18eb44207e7987781ec2ff214793196038442bdc1466fdf5498f3e87ec58285",
+        "zero_based_source_row": 91,
+        "problem_sha256": "d06c3e7f2d19047cd3277aa758fb2ec9c2f90726558b602e917b1173139cef92"
+      },
+      {
+        "record_id": "5be4476a9981673ccd23aceb630bd133be4816e4d42ce238f380972b1d6e925d",
+        "model_id": "allenai/Olmo-3-7B-Think",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "fa8af758c6519fc97a9d0bd9017feb6f12232b52",
+        "parquet_sha256": "e18eb44207e7987781ec2ff214793196038442bdc1466fdf5498f3e87ec58285",
+        "zero_based_source_row": 20,
+        "problem_sha256": "b0cb8396e37bc02b4b8b0599714866c60efbc52061d43e6ea0f4519921ba99e6"
+      },
+      {
+        "record_id": "72c6ecd7a51784c7766b96b43ce33f69c09f4ef4654209fe1dd328ae545de388",
+        "model_id": "Qwen/Qwen3.5-4B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "fa8af758c6519fc97a9d0bd9017feb6f12232b52",
+        "parquet_sha256": "e18eb44207e7987781ec2ff214793196038442bdc1466fdf5498f3e87ec58285",
+        "zero_based_source_row": 13,
+        "problem_sha256": "45c5347414182113806c836eed99dfbefd5f92db17423fc1092677f16ae497a0"
+      },
+      {
+        "record_id": "75c008843e66652a427f9f39f65e5516cf6eba5982bb18c91408f943cee05464",
+        "model_id": "Skywork/Skywork-OR1-Math-7B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "fa8af758c6519fc97a9d0bd9017feb6f12232b52",
+        "parquet_sha256": "e18eb44207e7987781ec2ff214793196038442bdc1466fdf5498f3e87ec58285",
+        "zero_based_source_row": 15,
+        "problem_sha256": "cba4eb5fe5dc6660eb2b921df9b91f8ca2bf981690eb13cf24b8ca0328026544"
+      },
+      {
+        "record_id": "7aa9ef2542d963a737996589c00d3e3bd7eae7f9eb19ff8730643145a2773aad",
+        "model_id": "Qwen/Qwen3.5-4B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "fa8af758c6519fc97a9d0bd9017feb6f12232b52",
+        "parquet_sha256": "e18eb44207e7987781ec2ff214793196038442bdc1466fdf5498f3e87ec58285",
+        "zero_based_source_row": 6,
+        "problem_sha256": "26a263ad81138dbfb41647a1e55af77c0b8ab02d4b051fc23722a7f0c403535d"
+      },
+      {
+        "record_id": "7bd5ba5d87d7eb64cc8c06ae2c18a8dd25f73f42fee1d5bbed158014bac5b10a",
+        "model_id": "Skywork/Skywork-OR1-Math-7B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "fa8af758c6519fc97a9d0bd9017feb6f12232b52",
+        "parquet_sha256": "e18eb44207e7987781ec2ff214793196038442bdc1466fdf5498f3e87ec58285",
+        "zero_based_source_row": 84,
+        "problem_sha256": "f862f0368b2ad1a8459a02663dad9474cb8d907be3263542ca5b39b0154eba39"
+      },
+      {
+        "record_id": "7be8c269f463ce5473c8ce88f02fae45c00bef3cdb9448c7f9980ff16f1edbdd",
+        "model_id": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "fa8af758c6519fc97a9d0bd9017feb6f12232b52",
+        "parquet_sha256": "e18eb44207e7987781ec2ff214793196038442bdc1466fdf5498f3e87ec58285",
+        "zero_based_source_row": 30,
+        "problem_sha256": "f862f0368b2ad1a8459a02663dad9474cb8d907be3263542ca5b39b0154eba39"
+      },
+      {
+        "record_id": "7ea43d00ee99a5174e5de2eb8a228de255487ff77a7d62cfe6719c548d5c0a55",
+        "model_id": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "fa8af758c6519fc97a9d0bd9017feb6f12232b52",
+        "parquet_sha256": "e18eb44207e7987781ec2ff214793196038442bdc1466fdf5498f3e87ec58285",
+        "zero_based_source_row": 33,
+        "problem_sha256": "d06c3e7f2d19047cd3277aa758fb2ec9c2f90726558b602e917b1173139cef92"
+      },
+      {
+        "record_id": "8b9018d7433339c241f0a223b7ce86dfa1df5a449c18f255907caaf555a85dac",
+        "model_id": "allenai/Olmo-3-7B-Think",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "fa8af758c6519fc97a9d0bd9017feb6f12232b52",
+        "parquet_sha256": "e18eb44207e7987781ec2ff214793196038442bdc1466fdf5498f3e87ec58285",
+        "zero_based_source_row": 22,
+        "problem_sha256": "a59a836b9807d87b043a90da11ecf3b9ed97651dbf29f3476d0af981d7a4494e"
+      },
+      {
+        "record_id": "91edd0a9515137c2f4f8db3c26c6b948a61cf819068cf3d12e85cf5fe9145bb2",
+        "model_id": "Qwen/Qwen3.5-4B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "fa8af758c6519fc97a9d0bd9017feb6f12232b52",
+        "parquet_sha256": "e18eb44207e7987781ec2ff214793196038442bdc1466fdf5498f3e87ec58285",
+        "zero_based_source_row": 10,
+        "problem_sha256": "7443669f7e9038ecbaa20040585b634dda36623e0129c5fb18d9e5cf895db73e"
+      },
+      {
+        "record_id": "9333850ebe456a3a577c37756ba1a41fed164dd1345526ddffa6e6c1ba531a7a",
+        "model_id": "Qwen/Qwen3.5-4B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "fa8af758c6519fc97a9d0bd9017feb6f12232b52",
+        "parquet_sha256": "e18eb44207e7987781ec2ff214793196038442bdc1466fdf5498f3e87ec58285",
+        "zero_based_source_row": 3,
+        "problem_sha256": "a59a836b9807d87b043a90da11ecf3b9ed97651dbf29f3476d0af981d7a4494e"
+      },
+      {
+        "record_id": "9496f68f52b286bd3a1d3ab8614f35ad49d38a0608eb4a56d7df8db7f6b7e22a",
+        "model_id": "Skywork/Skywork-OR1-Math-7B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "fa8af758c6519fc97a9d0bd9017feb6f12232b52",
+        "parquet_sha256": "e18eb44207e7987781ec2ff214793196038442bdc1466fdf5498f3e87ec58285",
+        "zero_based_source_row": 83,
+        "problem_sha256": "3f55fba10d99fd167d58e8b8497cfc04d69f37aa54ca942276608ea69ff7e5cc"
+      },
+      {
+        "record_id": "a6e350ab4304cb5fb5ede13377fadeabdd51394c92655bf547513b5354506a9e",
+        "model_id": "allenai/Olmo-3-7B-Think",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "fa8af758c6519fc97a9d0bd9017feb6f12232b52",
+        "parquet_sha256": "e18eb44207e7987781ec2ff214793196038442bdc1466fdf5498f3e87ec58285",
+        "zero_based_source_row": 18,
+        "problem_sha256": "f862f0368b2ad1a8459a02663dad9474cb8d907be3263542ca5b39b0154eba39"
+      },
+      {
+        "record_id": "aeb12e215334006cd15ca1268ff79cda592e1089272e77d67f211e4354200ada",
+        "model_id": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "fa8af758c6519fc97a9d0bd9017feb6f12232b52",
+        "parquet_sha256": "e18eb44207e7987781ec2ff214793196038442bdc1466fdf5498f3e87ec58285",
+        "zero_based_source_row": 32,
+        "problem_sha256": "2ca839cfbfc60e29b4b761e290c8a294243b03efe16b78f0fdd26484c5dcfecb"
+      },
+      {
+        "record_id": "b2741e2f335d38cb2a3b4d367bb492b6ddf1eef4673f834ca112e3e7e30d3f5c",
+        "model_id": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "fa8af758c6519fc97a9d0bd9017feb6f12232b52",
+        "parquet_sha256": "e18eb44207e7987781ec2ff214793196038442bdc1466fdf5498f3e87ec58285",
+        "zero_based_source_row": 28,
+        "problem_sha256": "26a263ad81138dbfb41647a1e55af77c0b8ab02d4b051fc23722a7f0c403535d"
+      },
+      {
+        "record_id": "b475a18166ed385873f01f831e76ada2fe918370595cda02317f7dcb20261352",
+        "model_id": "Qwen/Qwen3.5-4B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "fa8af758c6519fc97a9d0bd9017feb6f12232b52",
+        "parquet_sha256": "e18eb44207e7987781ec2ff214793196038442bdc1466fdf5498f3e87ec58285",
+        "zero_based_source_row": 12,
+        "problem_sha256": "7ee9d443789963a70fd30b4c9e23f3f773459bdef7479e92c5c73fe358ffb21a"
+      },
+      {
+        "record_id": "b5f65958ab29f4e81c36d7445426ef62b874df285a024b74eb8130b14df8481f",
+        "model_id": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "fa8af758c6519fc97a9d0bd9017feb6f12232b52",
+        "parquet_sha256": "e18eb44207e7987781ec2ff214793196038442bdc1466fdf5498f3e87ec58285",
+        "zero_based_source_row": 27,
+        "problem_sha256": "37172384f0dc9b88dbceac3662922c5613eb492b3bb0fbc53fc7a3d0a383eca7"
+      },
+      {
+        "record_id": "ba3c3f7df1f50b18b0f7ce869992f4a675ebf5a27a50df7832da948d0a723e3a",
+        "model_id": "allenai/Olmo-3-7B-Think",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "fa8af758c6519fc97a9d0bd9017feb6f12232b52",
+        "parquet_sha256": "e18eb44207e7987781ec2ff214793196038442bdc1466fdf5498f3e87ec58285",
+        "zero_based_source_row": 25,
+        "problem_sha256": "11ff3e02ab225f8a4e517079706019ae57a67abf91958eed3f5fbedeb568000f"
+      },
+      {
+        "record_id": "bc558f87da5b0c5e611adf88f6ba472e2a1c318576684939f273f93931ebc104",
+        "model_id": "allenai/Olmo-3-7B-Think",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "fa8af758c6519fc97a9d0bd9017feb6f12232b52",
+        "parquet_sha256": "e18eb44207e7987781ec2ff214793196038442bdc1466fdf5498f3e87ec58285",
+        "zero_based_source_row": 19,
+        "problem_sha256": "1c2bec482bb1617a090f5dfbbbe4e22e6ec3b46086a8b4a33d78e1a7715e4ab9"
+      },
+      {
+        "record_id": "c74d85c459045075d232e23c505c32f71a6f47b3033b153d77980db191395d64",
+        "model_id": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "fa8af758c6519fc97a9d0bd9017feb6f12232b52",
+        "parquet_sha256": "e18eb44207e7987781ec2ff214793196038442bdc1466fdf5498f3e87ec58285",
+        "zero_based_source_row": 34,
+        "problem_sha256": "3f55fba10d99fd167d58e8b8497cfc04d69f37aa54ca942276608ea69ff7e5cc"
+      },
+      {
+        "record_id": "d2a69300e05819561034e6a2e228dc8eadbc182e4a7f1ae2afd46d9f091ce829",
+        "model_id": "Skywork/Skywork-OR1-Math-7B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "fa8af758c6519fc97a9d0bd9017feb6f12232b52",
+        "parquet_sha256": "e18eb44207e7987781ec2ff214793196038442bdc1466fdf5498f3e87ec58285",
+        "zero_based_source_row": 16,
+        "problem_sha256": "7ee9d443789963a70fd30b4c9e23f3f773459bdef7479e92c5c73fe358ffb21a"
+      },
+      {
+        "record_id": "d3409e6079fcc4424c9989da84c7764106188f41954a72799dce9234223357fb",
+        "model_id": "Qwen/Qwen3.5-4B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "fa8af758c6519fc97a9d0bd9017feb6f12232b52",
+        "parquet_sha256": "e18eb44207e7987781ec2ff214793196038442bdc1466fdf5498f3e87ec58285",
+        "zero_based_source_row": 1,
+        "problem_sha256": "d06c3e7f2d19047cd3277aa758fb2ec9c2f90726558b602e917b1173139cef92"
+      },
+      {
+        "record_id": "d403965506c7461f5d08f984df92b8d428a13535da195e696ebe4521b025b0ee",
+        "model_id": "Skywork/Skywork-OR1-Math-7B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "fa8af758c6519fc97a9d0bd9017feb6f12232b52",
+        "parquet_sha256": "e18eb44207e7987781ec2ff214793196038442bdc1466fdf5498f3e87ec58285",
+        "zero_based_source_row": 82,
+        "problem_sha256": "26a263ad81138dbfb41647a1e55af77c0b8ab02d4b051fc23722a7f0c403535d"
+      },
+      {
+        "record_id": "dfd9cb2aff0d0f751763a9cc000bfa0f87e238a44fcf0e964076d791a79fc6c1",
+        "model_id": "Qwen/Qwen3.5-4B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "fa8af758c6519fc97a9d0bd9017feb6f12232b52",
+        "parquet_sha256": "e18eb44207e7987781ec2ff214793196038442bdc1466fdf5498f3e87ec58285",
+        "zero_based_source_row": 11,
+        "problem_sha256": "f02e2f6622643c8d2f20b0fbe3273913650d0a95ce2033c856ed306f2fa9099f"
+      },
+      {
+        "record_id": "ee133f124c717dc21d55748a506c8fa9d63202197f31fb8802774626734b050b",
+        "model_id": "allenai/Olmo-3-7B-Think",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "fa8af758c6519fc97a9d0bd9017feb6f12232b52",
+        "parquet_sha256": "e18eb44207e7987781ec2ff214793196038442bdc1466fdf5498f3e87ec58285",
+        "zero_based_source_row": 23,
+        "problem_sha256": "0412b80ad1a49c53292d0612113f1d9310762a39159d3e1a87c8722b0e4ef0bf"
+      },
+      {
+        "record_id": "f08973d4558fbe61d7395beec7f8cba696b7d3599824f1c27c1739661856c540",
+        "model_id": "allenai/Olmo-3-7B-Think",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "fa8af758c6519fc97a9d0bd9017feb6f12232b52",
+        "parquet_sha256": "e18eb44207e7987781ec2ff214793196038442bdc1466fdf5498f3e87ec58285",
+        "zero_based_source_row": 21,
+        "problem_sha256": "5e78de5d5cba59f5dca4f0aa0bd6b5f0cd54d41a4e99192ddfcbcc7caca42621"
+      },
+      {
+        "record_id": "f5c94061cf87ef701c25880a2a5c786058149615455a3c58a0b5a84f3ee538d1",
+        "model_id": "Skywork/Skywork-OR1-Math-7B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "fa8af758c6519fc97a9d0bd9017feb6f12232b52",
+        "parquet_sha256": "e18eb44207e7987781ec2ff214793196038442bdc1466fdf5498f3e87ec58285",
+        "zero_based_source_row": 85,
+        "problem_sha256": "0412b80ad1a49c53292d0612113f1d9310762a39159d3e1a87c8722b0e4ef0bf"
+      },
+      {
+        "record_id": "f70f69dd3279ec21f71a9c15bf34690865775822f6d1c89207de60682cd188c7",
+        "model_id": "Qwen/Qwen3.5-4B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "fa8af758c6519fc97a9d0bd9017feb6f12232b52",
+        "parquet_sha256": "e18eb44207e7987781ec2ff214793196038442bdc1466fdf5498f3e87ec58285",
+        "zero_based_source_row": 7,
+        "problem_sha256": "0412b80ad1a49c53292d0612113f1d9310762a39159d3e1a87c8722b0e4ef0bf"
+      },
+      {
+        "record_id": "f76d76e575d05b29d4ea64e6de2c79e6414f035aabd3a740bf9067445f532d57",
+        "model_id": "Skywork/Skywork-OR1-Math-7B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "fa8af758c6519fc97a9d0bd9017feb6f12232b52",
+        "parquet_sha256": "e18eb44207e7987781ec2ff214793196038442bdc1466fdf5498f3e87ec58285",
+        "zero_based_source_row": 87,
+        "problem_sha256": "7443669f7e9038ecbaa20040585b634dda36623e0129c5fb18d9e5cf895db73e"
+      },
+      {
+        "record_id": "f83719b968ee9f09d54f0c1373668a86a1619a6279b4a98f6110340df505d504",
+        "model_id": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+        "dataset": "aimo-interp/train-main-v2",
+        "revision": "fa8af758c6519fc97a9d0bd9017feb6f12232b52",
+        "parquet_sha256": "e18eb44207e7987781ec2ff214793196038442bdc1466fdf5498f3e87ec58285",
+        "zero_based_source_row": 31,
+        "problem_sha256": "a59a836b9807d87b043a90da11ecf3b9ed97651dbf29f3476d0af981d7a4494e"
+      }
+    ]
+  },
+  "cohort_counts": {
+    "relation": 32,
+    "fallback": 31,
+    "sensitivity": 43
+  },
+  "all_supplied_labels_cross_checked_with_original_public_rows": true
+}

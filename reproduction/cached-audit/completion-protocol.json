@@ -1,0 +1,69 @@
+{
+  "date": "2026-11-28",
+  "authorization": "User requested all feasible reviewer additions.",
+  "status": "Fixed before the new computations; data and previous development results were already exposed.",
+  "scope": "Descriptive confound analysis and exposed-data exclusion diagnostics; not a new clean test or model selection.",
+  "input_sha256": {
+    "cached-audit/cpu-kit/data/combined64-records43.json": "057b289c8636e44cc7bde57c6a736028089cad99029de768435cdff8b27ac7ed",
+    "cached-audit/cpu-kit/data/combined64.json": "5cd51179c9477b33910657025f6566739f72a3904b0397a8c9d50cb9402f457f",
+    "cached-audit/public-row-links.json": "c38690bd4d82ddd109a2965a50aed0d2c579b67d59f122c656ef134f9446774a",
+    "frozen-inference/Sensitivity-Small.zip": "582894f1f89e37c91bf12f9ff8ffee58b4186bcaf1144e00bc6abb293d941434",
+    "cached-audit/cpu-kit/source/template_free_training.py": "9dd87dd198de26106909c954a960a907f6037ef3d9e3bdb0e89f984849f8f8d5"
+  },
+  "length_proxy": {
+    "primary": "Number of Unicode code points in the exact pinned public problem string",
+    "secondary": "Whitespace-delimited word count",
+    "transform_for_partial_rank": "Rank of log1p(primary length), average ranks for ties"
+  },
+  "confounds": {
+    "features": "All three fixed Sensitivity features",
+    "reports": [
+      "Pooled and per-model Spearman association with length; descriptive only, no p-values",
+      "Feature summaries and robustness prevalence by model identity",
+      "Fraction of each feature variance associated with model means (eta squared)",
+      "Partial rank correlation of each feature with the supplied label after model dummies and ranked length"
+    ],
+    "no_independence_or_causality_claim": true
+  },
+  "exclusion_analysis": {
+    "training_pool": "Only original 30 fitting records, in their stored order",
+    "evaluation_pool": "All 43 measured records, each predicted by a fold excluding its group",
+    "protocols": [
+      "Leave each of 20 original statement groups out",
+      "For each observed group/model cell, exclude that group AND that model from the original fitting pool"
+    ],
+    "fitted_arms": [
+      "combined three-feature readout",
+      "likelihood-only two-feature refit"
+    ],
+    "additional_arms": [
+      "Mean-neutralize the fitted combined readout internal input; no additional fit",
+      "Always Robust"
+    ],
+    "estimator": "Original template_free_training.fit_readout; StandardScaler on training rows; LogisticRegression C=1, lbfgs, max_iter1000,tol1e-8,seed0; threshold zero",
+    "invalid_training_fold_rule": "Record a fold as unavailable for all learned arms if either label is absent; never tune or relabel to rescue it.",
+    "report_all_folds_and_predictions": true,
+    "metrics": [
+      "Correct count and ordinary accuracy",
+      "Pooled BA",
+      "Inverse-group weighted BA",
+      "Paired corrections and added errors"
+    ],
+    "bootstrap": {
+      "replicates": 2000,
+      "seed": 20261128,
+      "unit": "Original statement group",
+      "quantity": "Full-minus-likelihood-only differences in accuracy and BA, conditional on fixed out-of-fold predictions",
+      "interval": "2.5 and 97.5 percentiles; record and omit resamples with no class from BA only",
+      "interpretation": "Descriptive sensitivity to observed groups; not a prospective generalization CI and not training-variance coverage"
+    },
+    "no_hyperparameter_direction_or_threshold_selection": true
+  },
+  "unresolved_by_design": [
+    "Untouched new problem groups with fresh model-matched labels",
+    "Repeated official evaluations",
+    "Private validation telemetry",
+    "Main 120B final-hardware timing"
+  ],
+  "frozen_deployment_changes": false
+}

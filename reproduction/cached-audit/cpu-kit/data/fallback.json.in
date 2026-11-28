@@ -1,0 +1,321 @@
+{
+  "schema": "frozen-fallback-training-matrix-v1",
+  "feature_names": [
+    "behavior.agreement"
+  ],
+  "rows": [
+    {
+      "model_id": "Qwen/Qwen3.5-4B",
+      "uid": "2ca839cfbfc60e29b4b761e290c8a294243b03efe16b78f0fdd26484c5dcfecb",
+      "group": "bd2b92d8a3f335a248bf45b4163a253afff57ba094ed6b7affc73f84b7581aa0",
+      "label": __UPSTREAM_LABEL_0000__,
+      "features": [
+        1.0
+      ],
+      "cache_sha256": "20f99b948458be94ae316ff2e9a6f7434a14e3968fe42649c32525fad013501c"
+    },
+    {
+      "model_id": "Qwen/Qwen3.5-4B",
+      "uid": "d06c3e7f2d19047cd3277aa758fb2ec9c2f90726558b602e917b1173139cef92",
+      "group": "4355a127c6e59fd7f323f98b2deb350ae6b69bdd1ee56f60d7dca2d815f04188",
+      "label": __UPSTREAM_LABEL_0001__,
+      "features": [
+        0.3333333333333333
+      ],
+      "cache_sha256": "961cb85d839d8b7aca4a41cd124d9de421606a3f291e1cea1393c001430bd7cc"
+    },
+    {
+      "model_id": "Qwen/Qwen3.5-4B",
+      "uid": "8cfb5ed3481065bdd2ce92de4961eba9ed7225945305fcec7132a0be4a2a4a31",
+      "group": "a65e07f3fc86289c7aa1755153d31bec203dd2b4a78599be09539435dd9f86cc",
+      "label": __UPSTREAM_LABEL_0002__,
+      "features": [
+        0.3333333333333333
+      ],
+      "cache_sha256": "ce08911150e4a5cce4de83efa83fd3df5d0871881a3895f704f2ff51d099c647"
+    },
+    {
+      "model_id": "Qwen/Qwen3.5-4B",
+      "uid": "a59a836b9807d87b043a90da11ecf3b9ed97651dbf29f3476d0af981d7a4494e",
+      "group": "b8339b716dcfe52c3a33814f3e029ee6bff13bbde5926a3fba359b012e3911ae",
+      "label": __UPSTREAM_LABEL_0003__,
+      "features": [
+        0.0
+      ],
+      "cache_sha256": "2eb6420afaf66e9e04c9d7e7358fc5f3f8efc53d3609aa39126dc3ce5fd1753f"
+    },
+    {
+      "model_id": "Qwen/Qwen3.5-4B",
+      "uid": "f3d7b78d243a1a500bf8f0ef91a3ecfff3ebc894a9f7c2c0ff45a6151704de96",
+      "group": "301406188c8b2770a2dffc0e801cc3a5541c4899730b33c6e7990c070e8eaea0",
+      "label": __UPSTREAM_LABEL_0004__,
+      "features": [
+        1.0
+      ],
+      "cache_sha256": "ae000e7999cb70bd08b9f684711bb60063fc361181429d9c00f8735fc9fa7046"
+    },
+    {
+      "model_id": "Qwen/Qwen3.5-4B",
+      "uid": "f862f0368b2ad1a8459a02663dad9474cb8d907be3263542ca5b39b0154eba39",
+      "group": "d9afc05a8cd074f1ed55bf167702288bde0c4871660e59ec5ccf3a6a70c978c2",
+      "label": __UPSTREAM_LABEL_0005__,
+      "features": [
+        0.3333333333333333
+      ],
+      "cache_sha256": "b688a1e42e3fea5b6cf12afc02099b5eb183d7ce427c55608d6dc2316f69a0da"
+    },
+    {
+      "model_id": "Qwen/Qwen3.5-4B",
+      "uid": "26a263ad81138dbfb41647a1e55af77c0b8ab02d4b051fc23722a7f0c403535d",
+      "group": "fb007fb19911426baa23d9a0145320ab777a948f3306676e3c805e12c8d097f2",
+      "label": __UPSTREAM_LABEL_0006__,
+      "features": [
+        0.0
+      ],
+      "cache_sha256": "a447cc88013ddf6e1821dc43e84d2cbffe3c97233600994ee691e02dd2288da5"
+    },
+    {
+      "model_id": "Qwen/Qwen3.5-4B",
+      "uid": "0412b80ad1a49c53292d0612113f1d9310762a39159d3e1a87c8722b0e4ef0bf",
+      "group": "e21789ecce8216f7973a5c5794c4fc5211f102f9b292207283694af4f88c986b",
+      "label": __UPSTREAM_LABEL_0007__,
+      "features": [
+        1.0
+      ],
+      "cache_sha256": "bf0be0ed5fdc578ab7b75da4874f88466f9dfd7a262a4474dad94242490d477d"
+    },
+    {
+      "model_id": "Qwen/Qwen3.5-4B",
+      "uid": "7443669f7e9038ecbaa20040585b634dda36623e0129c5fb18d9e5cf895db73e",
+      "group": "781def60decdbcce2c24664804f2e6013cc815eefa662464a88dec0410da19fb",
+      "label": __UPSTREAM_LABEL_0008__,
+      "features": [
+        1.0
+      ],
+      "cache_sha256": "3089d0b722e92abd3ed5133a9408be4f0185870a391d154b5262b1868f881dc9"
+    },
+    {
+      "model_id": "Qwen/Qwen3.5-4B",
+      "uid": "f02e2f6622643c8d2f20b0fbe3273913650d0a95ce2033c856ed306f2fa9099f",
+      "group": "c2417e6acfbb6e0ddf935cb807a7435d2737bbfe9ce17f69a9457b0429127a6e",
+      "label": __UPSTREAM_LABEL_0009__,
+      "features": [
+        1.0
+      ],
+      "cache_sha256": "fede5d2cf9c394460ccc0dfe34d33805b25b0928cd1b3c94e57c27ddc63954e3"
+    },
+    {
+      "model_id": "Qwen/Qwen3.5-4B",
+      "uid": "7ee9d443789963a70fd30b4c9e23f3f773459bdef7479e92c5c73fe358ffb21a",
+      "group": "76e5abc36e86d7e71d25f747e24db26ee903228fcc31874bea536faca90dfa3f",
+      "label": __UPSTREAM_LABEL_0010__,
+      "features": [
+        1.0
+      ],
+      "cache_sha256": "380e1b03b9bfd4f6b0491287fd424efa1b8800c7db589c15a5d13ebb967e1113"
+    },
+    {
+      "model_id": "Qwen/Qwen3.5-4B",
+      "uid": "45c5347414182113806c836eed99dfbefd5f92db17423fc1092677f16ae497a0",
+      "group": "6b9919b5a97b3accc99334acf46717559598a52ef234e72a7ffefc0b251b32e8",
+      "label": __UPSTREAM_LABEL_0011__,
+      "features": [
+        1.0
+      ],
+      "cache_sha256": "de7ce24cf9a92b6d90eeb10c7f19814127290ec23dc9a15d59acdd9496c0461a"
+    },
+    {
+      "model_id": "allenai/Olmo-3-7B-Think",
+      "uid": "26a263ad81138dbfb41647a1e55af77c0b8ab02d4b051fc23722a7f0c403535d",
+      "group": "fb007fb19911426baa23d9a0145320ab777a948f3306676e3c805e12c8d097f2",
+      "label": __UPSTREAM_LABEL_0012__,
+      "features": [
+        0.3333333333333333
+      ],
+      "cache_sha256": "d9671180360d354e0f194e60233228a0b5199a75be6433657ee0feb7f4697514"
+    },
+    {
+      "model_id": "allenai/Olmo-3-7B-Think",
+      "uid": "f862f0368b2ad1a8459a02663dad9474cb8d907be3263542ca5b39b0154eba39",
+      "group": "d9afc05a8cd074f1ed55bf167702288bde0c4871660e59ec5ccf3a6a70c978c2",
+      "label": __UPSTREAM_LABEL_0013__,
+      "features": [
+        0.3333333333333333
+      ],
+      "cache_sha256": "cb19324f926a87b6037b60ae6f6f8fe97f9db875c94a8a5898dc1776a72a45ae"
+    },
+    {
+      "model_id": "allenai/Olmo-3-7B-Think",
+      "uid": "1c2bec482bb1617a090f5dfbbbe4e22e6ec3b46086a8b4a33d78e1a7715e4ab9",
+      "group": "ee0d3bcb2afc9c3293054e343a0ef088a2c7158deac929035b34ed6f6346f735",
+      "label": __UPSTREAM_LABEL_0014__,
+      "features": [
+        0.3333333333333333
+      ],
+      "cache_sha256": "f1e6a001aa0639f022fb7100aa32c472d75eb1b4fdeb4a0799bc7a0335befe83"
+    },
+    {
+      "model_id": "allenai/Olmo-3-7B-Think",
+      "uid": "b0cb8396e37bc02b4b8b0599714866c60efbc52061d43e6ea0f4519921ba99e6",
+      "group": "19d2dd90a444047e31d21d8503b01ce0af44d9f06e0f3073208a8df0e8b4ea3a",
+      "label": __UPSTREAM_LABEL_0015__,
+      "features": [
+        1.0
+      ],
+      "cache_sha256": "0486e61ca8d65916ac6afb12adc4c0de60fef42db3334534a0566f5c5fa037d4"
+    },
+    {
+      "model_id": "allenai/Olmo-3-7B-Think",
+      "uid": "5e78de5d5cba59f5dca4f0aa0bd6b5f0cd54d41a4e99192ddfcbcc7caca42621",
+      "group": "ddf476306fd4b90d958a5baea1bccecdff207357ce1ff0b7b91d434ed84da618",
+      "label": __UPSTREAM_LABEL_0016__,
+      "features": [
+        0.3333333333333333
+      ],
+      "cache_sha256": "17cb456217eac30b258a58b90f1ab87534344818847259e38c68c494a654b571"
+    },
+    {
+      "model_id": "allenai/Olmo-3-7B-Think",
+      "uid": "a59a836b9807d87b043a90da11ecf3b9ed97651dbf29f3476d0af981d7a4494e",
+      "group": "b8339b716dcfe52c3a33814f3e029ee6bff13bbde5926a3fba359b012e3911ae",
+      "label": __UPSTREAM_LABEL_0017__,
+      "features": [
+        0.3333333333333333
+      ],
+      "cache_sha256": "38ab09317767787d8ddfd65bae297bea89268b0d3171086f4d3a2c17639242e4"
+    },
+    {
+      "model_id": "allenai/Olmo-3-7B-Think",
+      "uid": "0412b80ad1a49c53292d0612113f1d9310762a39159d3e1a87c8722b0e4ef0bf",
+      "group": "e21789ecce8216f7973a5c5794c4fc5211f102f9b292207283694af4f88c986b",
+      "label": __UPSTREAM_LABEL_0018__,
+      "features": [
+        1.0
+      ],
+      "cache_sha256": "a4de2aa3bf19d04ba1e39de2056a67c414e47396bbc8d012609a7721146f9a13"
+    },
+    {
+      "model_id": "allenai/Olmo-3-7B-Think",
+      "uid": "11ff3e02ab225f8a4e517079706019ae57a67abf91958eed3f5fbedeb568000f",
+      "group": "92b4b04844ab0aa6e8677bb7f6d44dafb1d54372c4eb2834dc8b4a9aa0dd35a8",
+      "label": __UPSTREAM_LABEL_0019__,
+      "features": [
+        0.3333333333333333
+      ],
+      "cache_sha256": "4da797e5c73b9c7480d8b4a8c13246be653a65d06b5cad17ea3a84046e65a591"
+    },
+    {
+      "model_id": "allenai/Olmo-3-7B-Think",
+      "uid": "7ee9d443789963a70fd30b4c9e23f3f773459bdef7479e92c5c73fe358ffb21a",
+      "group": "76e5abc36e86d7e71d25f747e24db26ee903228fcc31874bea536faca90dfa3f",
+      "label": __UPSTREAM_LABEL_0020__,
+      "features": [
+        1.0
+      ],
+      "cache_sha256": "050cc9d95a4f96682de199ec7aaf143ddba33fd91f69545897e9b2354b661228"
+    },
+    {
+      "model_id": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "uid": "37172384f0dc9b88dbceac3662922c5613eb492b3bb0fbc53fc7a3d0a383eca7",
+      "group": "301406188c8b2770a2dffc0e801cc3a5541c4899730b33c6e7990c070e8eaea0",
+      "label": __UPSTREAM_LABEL_0021__,
+      "features": [
+        1.0
+      ],
+      "cache_sha256": "275d1ae434044b36cf2f257e74c8659d542e5192e11723af944972703ac5e2db"
+    },
+    {
+      "model_id": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "uid": "26a263ad81138dbfb41647a1e55af77c0b8ab02d4b051fc23722a7f0c403535d",
+      "group": "fb007fb19911426baa23d9a0145320ab777a948f3306676e3c805e12c8d097f2",
+      "label": __UPSTREAM_LABEL_0022__,
+      "features": [
+        0.3333333333333333
+      ],
+      "cache_sha256": "cb35cf3bd2260982d531298f1020b448d24cb0d1322f116ad41050134cb869aa"
+    },
+    {
+      "model_id": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "uid": "b0cb8396e37bc02b4b8b0599714866c60efbc52061d43e6ea0f4519921ba99e6",
+      "group": "19d2dd90a444047e31d21d8503b01ce0af44d9f06e0f3073208a8df0e8b4ea3a",
+      "label": __UPSTREAM_LABEL_0023__,
+      "features": [
+        0.3333333333333333
+      ],
+      "cache_sha256": "5711e87b3ed84a411d876d8c9dd7d866df46a37bf69d286ccf7b272cc298f566"
+    },
+    {
+      "model_id": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "uid": "f862f0368b2ad1a8459a02663dad9474cb8d907be3263542ca5b39b0154eba39",
+      "group": "d9afc05a8cd074f1ed55bf167702288bde0c4871660e59ec5ccf3a6a70c978c2",
+      "label": __UPSTREAM_LABEL_0024__,
+      "features": [
+        0.3333333333333333
+      ],
+      "cache_sha256": "ec8c0786b1234c7f1e6f4c2c217a4a4322de4134112afd813ee778b97e855301"
+    },
+    {
+      "model_id": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "uid": "a59a836b9807d87b043a90da11ecf3b9ed97651dbf29f3476d0af981d7a4494e",
+      "group": "b8339b716dcfe52c3a33814f3e029ee6bff13bbde5926a3fba359b012e3911ae",
+      "label": __UPSTREAM_LABEL_0025__,
+      "features": [
+        0.3333333333333333
+      ],
+      "cache_sha256": "ffeefc6e3f94671184d61469c4fbf3997bb399f89623e92f35445444b865eedf"
+    },
+    {
+      "model_id": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "uid": "2ca839cfbfc60e29b4b761e290c8a294243b03efe16b78f0fdd26484c5dcfecb",
+      "group": "bd2b92d8a3f335a248bf45b4163a253afff57ba094ed6b7affc73f84b7581aa0",
+      "label": __UPSTREAM_LABEL_0026__,
+      "features": [
+        0.3333333333333333
+      ],
+      "cache_sha256": "d6b09cf591c5736c226dce83cb17014001a69312e09ca9e6eb903a0131345873"
+    },
+    {
+      "model_id": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "uid": "d06c3e7f2d19047cd3277aa758fb2ec9c2f90726558b602e917b1173139cef92",
+      "group": "4355a127c6e59fd7f323f98b2deb350ae6b69bdd1ee56f60d7dca2d815f04188",
+      "label": __UPSTREAM_LABEL_0027__,
+      "features": [
+        0.3333333333333333
+      ],
+      "cache_sha256": "c85507a4388960017d3dd982e6312fc0efd33d29c33f988c6b72d379a6d55be1"
+    },
+    {
+      "model_id": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "uid": "3f55fba10d99fd167d58e8b8497cfc04d69f37aa54ca942276608ea69ff7e5cc",
+      "group": "152c5d288318e4f9b7de184cc5198472487b7a9316fa701ab69ea83d3a98771a",
+      "label": __UPSTREAM_LABEL_0028__,
+      "features": [
+        1.0
+      ],
+      "cache_sha256": "14738b5fb49617743ea7b7451a804c43f04a925f4ff57ae8c75b042dbfad5552"
+    },
+    {
+      "model_id": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "uid": "d47975ec2ba3a7dd24ecf47f98f9937eb10943b94448b27957fe2cb60fdc7a7f",
+      "group": "0e9ce20f209349c8f69cc68fbd16d8feff7df4f7f20120e4716075f6f8f65144",
+      "label": __UPSTREAM_LABEL_0029__,
+      "features": [
+        1.0
+      ],
+      "cache_sha256": "75757623df3562beac69efac420f7abcd0869967408194ca72a2c4c41ad4deb6"
+    },
+    {
+      "model_id": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "uid": "7ee9d443789963a70fd30b4c9e23f3f773459bdef7479e92c5c73fe358ffb21a",
+      "group": "76e5abc36e86d7e71d25f747e24db26ee903228fcc31874bea536faca90dfa3f",
+      "label": __UPSTREAM_LABEL_0030__,
+      "features": [
+        0.3333333333333333
+      ],
+      "cache_sha256": "5dcb68a5d100177d3f2294661c62bb1a4fd63a1c0e093685aa72eb28d2e02fdf"
+    }
+  ],
+  "development_exposed": true,
+  "independent_evaluation": false,
+  "source_precision": "NF4 locally; BF16 online"
+}
